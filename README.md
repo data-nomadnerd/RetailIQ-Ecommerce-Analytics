@@ -260,3 +260,9 @@ Interested in Data Analytics, Business Intelligence
 and Artificial Intelligence.
 
 GitHub: https://github.com/data-nomadnerd
+
+## 🚀 Live Dashboard
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://retailiq-sahil.streamlit.app/)
+
+[Click here to explore the live interactive dashboard](https://retailiq-sahil.streamlit.app/)
