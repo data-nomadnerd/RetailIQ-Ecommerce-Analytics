@@ -302,7 +302,7 @@ st.title(titles[page])
 
 if page in pages[:4]:
 
-    file = need(DATA / "cleaned_sales.csv")
+    file = need(DATA / "sales_dashboard.csv.gz")
 
     d = load_sales(
         file,
