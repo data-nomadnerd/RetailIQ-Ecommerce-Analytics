@@ -1,0 +1,37 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Raw dataset
+data/raw/
+
+# Customer-level datasets
+data/processed/customer_data.csv
+data/processed/rfm_analysis.csv
+data/processed/cleaned_sales.csv
+data/processed/cancelled_orders.csv
+data/processed/review_data.csv
+
+# Generated reports
+reports/*.html
+reports/customer_analysis.xlsx
+reports/retention_analysis.xlsx
+
+# Environment variables
+.env
+.streamlit/secrets.toml
+
+# System files
+Thumbs.db
+.DS_Store
